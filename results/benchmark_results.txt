@@ -1,0 +1,20 @@
+HPC FLOOD PREDICTION PROJECT
+Performance Benchmark Results
+
+Dataset Size: 1,000,000 records
+
+1. Sequential Processing
+Number of Processes: 1
+Execution Time: 5.62 seconds
+
+2. Parallel Processing
+Number of Processes: 4
+Execution Time: 3.58 seconds
+
+3. Performance Analysis
+Speedup: 1.57x
+Time Saved: Approximately 36%
+
+Conclusion:
+Parallel processing completed the same computational workload
+faster than sequential processing in this experiment.
